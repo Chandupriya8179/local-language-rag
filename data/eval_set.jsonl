@@ -1,0 +1,24 @@
+{"question": "How much money does PM-KISAN give farmers each year?", "lang": "en", "gold_scheme": "pm_kisan", "must_contain": "6,000"}
+{"question": "पीएम-किसान योजना में किसानों को हर साल कितनी राशि मिलती है?", "lang": "hi", "gold_scheme": "pm_kisan", "must_contain": "6,000"}
+{"question": "పీఎం-కిసాన్ పథకంలో రైతులకు ఏటా ఎంత డబ్బు వస్తుంది?", "lang": "te", "gold_scheme": "pm_kisan", "must_contain": "6,000"}
+{"question": "பிஎம்-கிசான் திட்டத்தில் விவசாயிகளுக்கு ஆண்டுக்கு எவ்வளவு பணம் கிடைக்கும்?", "lang": "ta", "gold_scheme": "pm_kisan", "must_contain": "6,000"}
+{"question": "Which scheme gives farmers a loan for seeds and fertiliser?", "lang": "en", "gold_scheme": "kcc", "must_contain": "Kisan Credit Card"}
+{"question": "बीज और खाद के लिए किसानों को कर्ज किस योजना से मिलता है?", "lang": "hi", "gold_scheme": "kcc", "must_contain": "किसान क्रेडिट कार्ड"}
+{"question": "విత్తనాలు, ఎరువుల కోసం రైతులకు రుణం ఏ పథకం ద్వారా వస్తుంది?", "lang": "te", "gold_scheme": "kcc", "must_contain": "కిసాన్ క్రెడిట్ కార్డ్"}
+{"question": "விதை, உரம் வாங்க விவசாயிகளுக்கு கடன் எந்தத் திட்டத்தில் கிடைக்கும்?", "lang": "ta", "gold_scheme": "kcc", "must_contain": "கிசான் கிரெடிட் கார்டு"}
+{"question": "Is there a subsidy to buy a tractor?", "lang": "en", "gold_scheme": "smam", "must_contain": "40"}
+{"question": "ट्रैक्टर खरीदने पर सब्सिडी कितनी मिलती है?", "lang": "hi", "gold_scheme": "smam", "must_contain": "40"}
+{"question": "ట్రాక్టర్ కొనడానికి సబ్సిడీ ఎంత వస్తుంది?", "lang": "te", "gold_scheme": "smam", "must_contain": "40"}
+{"question": "டிராக்டர் வாங்க மானியம் எவ்வளவு கிடைக்கும்?", "lang": "ta", "gold_scheme": "smam", "must_contain": "40"}
+{"question": "What premium do farmers pay for crop insurance in kharif?", "lang": "en", "gold_scheme": "pmfby", "must_contain": "2 percent"}
+{"question": "फसल बीमा में खरीफ फसल के लिए किसान को कितना प्रीमियम देना होता है?", "lang": "hi", "gold_scheme": "pmfby", "must_contain": "2 प्रतिशत"}
+{"question": "పంట బీమాలో ఖరీఫ్ పంటలకు రైతు ఎంత ప్రీమియం చెల్లించాలి?", "lang": "te", "gold_scheme": "pmfby", "must_contain": "2 శాతం"}
+{"question": "பயிர்க் காப்பீட்டில் காரீஃப் பயிருக்கு விவசாயி எவ்வளவு பிரீமியம் செலுத்த வேண்டும்?", "lang": "ta", "gold_scheme": "pmfby", "must_contain": "2 சதவீதம்"}
+{"question": "How much free hospital treatment cover does a poor family get?", "lang": "en", "gold_scheme": "ayushman", "must_contain": "₹5"}
+{"question": "गरीब परिवार को अस्पताल में मुफ्त इलाज का कितना कवर मिलता है?", "lang": "hi", "gold_scheme": "ayushman", "must_contain": "₹5"}
+{"question": "పేద కుటుంబానికి ఆసుపత్రిలో ఉచిత చికిత్సకు ఎంత బీమా లభిస్తుంది?", "lang": "te", "gold_scheme": "ayushman", "must_contain": "₹5"}
+{"question": "ஏழைக் குடும்பத்துக்கு மருத்துவமனையில் இலவச சிகிச்சைக்கு எவ்வளவு காப்பீடு கிடைக்கும்?", "lang": "ta", "gold_scheme": "ayushman", "must_contain": "₹5"}
+{"question": "How can a woman get a free lawyer?", "lang": "en", "gold_scheme": "legal_aid", "must_contain": "15100"}
+{"question": "महिला को मुफ्त वकील कैसे मिल सकता है?", "lang": "hi", "gold_scheme": "legal_aid", "must_contain": "15100"}
+{"question": "మహిళకు ఉచిత న్యాయవాది ఎలా లభిస్తారు?", "lang": "te", "gold_scheme": "legal_aid", "must_contain": "15100"}
+{"question": "பெண்ணுக்கு இலவச வழக்கறிஞர் எப்படி கிடைப்பார்?", "lang": "ta", "gold_scheme": "legal_aid", "must_contain": "15100"}

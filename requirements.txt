@@ -1,0 +1,10 @@
+# ---- Core (enough to run everything in the default mode) ----
+numpy
+scikit-learn
+
+# ---- Optional upgrades (install only what you want) ----
+# sentence-transformers   # multilingual embeddings: --retriever embed / hybrid
+# pypdf                   # read real scheme PDFs
+# faster-whisper          # voice input (Telugu / Hindi / Tamil)
+# streamlit               # web UI: streamlit run app.py
+# transformers torch accelerate   # local LLM answers: --generator hf

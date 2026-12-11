@@ -1,0 +1,449 @@
+{
+  "summary": {
+    "all": {
+      "recall@1": 0.9583333333333334,
+      "recall@3": 0.9583333333333334,
+      "mrr": 0.9583333333333334,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 0.9583333333333334
+    },
+    "en": {
+      "recall@1": 0.8333333333333334,
+      "recall@3": 0.8333333333333334,
+      "mrr": 0.8333333333333334,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 0.8333333333333334
+    },
+    "hi": {
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    "ta": {
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    "te": {
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    }
+  },
+  "rows": [
+    {
+      "question": "How much money does PM-KISAN give farmers each year?",
+      "lang": "en",
+      "gold_scheme": "pm_kisan",
+      "must_contain": "6,000",
+      "answer": "PM-KISAN gives income support of ₹6,000 per year to eligible farmer families. The amount is paid in three equal instalments of ₹2,000 directly into the bank account. To apply, keep your Aadhaar, land records and bank passbook ready and register at pmkisan.gov.in or a Common Service Centre (CSC).",
+      "retrieved": [
+        "pm_kisan",
+        "kcc",
+        "ayushman"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "पीएम-किसान योजना में किसानों को हर साल कितनी राशि मिलती है?",
+      "lang": "hi",
+      "gold_scheme": "pm_kisan",
+      "must_contain": "6,000",
+      "answer": "पीएम-किसान योजना के तहत पात्र किसान परिवारों को प्रति वर्ष ₹6,000 की आर्थिक सहायता दी जाती है। यह राशि ₹2,000 की तीन समान किस्तों में सीधे बैंक खाते में भेजी जाती है। आवेदन के लिए आधार, भूमि रिकॉर्ड और बैंक पासबुक तैयार रखें और pmkisan.gov.in या कॉमन सर्विस सेंटर (सीएससी) पर पंजीकरण करें।",
+      "retrieved": [
+        "pm_kisan",
+        "kcc",
+        "smam"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "పీఎం-కిసాన్ పథకంలో రైతులకు ఏటా ఎంత డబ్బు వస్తుంది?",
+      "lang": "te",
+      "gold_scheme": "pm_kisan",
+      "must_contain": "6,000",
+      "answer": "పీఎం-కిసాన్ పథకం కింద అర్హులైన రైతు కుటుంబాలకు సంవత్సరానికి ₹6,000 ఆర్థిక సహాయం అందుతుంది. ఈ మొత్తం ₹2,000 చొప్పున మూడు విడతలుగా నేరుగా బ్యాంకు ఖాతాలో జమ అవుతుంది. దరఖాస్తుకు ఆధార్, భూమి రికార్డులు, బ్యాంకు పాస్‌బుక్ సిద్ధంగా ఉంచుకుని pmkisan.gov.in లేదా కామన్ సర్వీస్ సెంటర్ (సీఎస్‌సీ)లో నమోదు చేసుకోవాలి.",
+      "retrieved": [
+        "pm_kisan",
+        "kcc",
+        "smam"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "பிஎம்-கிசான் திட்டத்தில் விவசாயிகளுக்கு ஆண்டுக்கு எவ்வளவு பணம் கிடைக்கும்?",
+      "lang": "ta",
+      "gold_scheme": "pm_kisan",
+      "must_contain": "6,000",
+      "answer": "பிஎம்-கிசான் திட்டத்தின் கீழ் தகுதியுள்ள விவசாயக் குடும்பங்களுக்கு ஆண்டுக்கு ₹6,000 நிதி உதவி வழங்கப்படுகிறது. இந்தத் தொகை ₹2,000 வீதம் மூன்று தவணைகளாக நேரடியாக வங்கிக் கணக்கில் செலுத்தப்படும். விண்ணப்பிக்க ஆதார், நில ஆவணங்கள், வங்கிப் புத்தகம் ஆகியவற்றுடன் pmkisan.gov.in அல்லது பொது சேவை மையத்தில் (சிஎஸ்சி) பதிவு செய்யவும்.",
+      "retrieved": [
+        "pm_kisan",
+        "ayushman",
+        "kcc"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "Which scheme gives farmers a loan for seeds and fertiliser?",
+      "lang": "en",
+      "gold_scheme": "kcc",
+      "must_contain": "Kisan Credit Card",
+      "answer": "The Kisan Credit Card (KCC) gives farmers short-term credit for seeds, fertiliser and other crop needs. Loans up to ₹3 lakh are available at a subsidised interest rate, with an extra benefit for repaying on time. Farmers can apply at any bank branch.",
+      "retrieved": [
+        "kcc",
+        "smam",
+        "pmfby"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "बीज और खाद के लिए किसानों को कर्ज किस योजना से मिलता है?",
+      "lang": "hi",
+      "gold_scheme": "kcc",
+      "must_contain": "किसान क्रेडिट कार्ड",
+      "answer": "किसान क्रेडिट कार्ड (केसीसी) किसानों को बीज, खाद और फसल की अन्य जरूरतों के लिए अल्पकालिक ऋण देता है। ₹3 लाख तक का ऋण रियायती ब्याज दर पर मिलता है और समय पर चुकाने पर अतिरिक्त लाभ मिलता है। किसान किसी भी बैंक शाखा में आवेदन कर सकते हैं।",
+      "retrieved": [
+        "kcc",
+        "pmfby",
+        "pm_kisan"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "విత్తనాలు, ఎరువుల కోసం రైతులకు రుణం ఏ పథకం ద్వారా వస్తుంది?",
+      "lang": "te",
+      "gold_scheme": "kcc",
+      "must_contain": "కిసాన్ క్రెడిట్ కార్డ్",
+      "answer": "కిసాన్ క్రెడిట్ కార్డ్ (కేసీసీ) ద్వారా రైతులకు విత్తనాలు, ఎరువులు, ఇతర పంట అవసరాలకు స్వల్పకాలిక రుణం లభిస్తుంది. ₹3 లక్షల వరకు రుణం రాయితీ వడ్డీ రేటుతో ఇస్తారు, సకాలంలో చెల్లిస్తే అదనపు ప్రయోజనం ఉంటుంది. రైతులు ఏ బ్యాంకు శాఖలోనైనా దరఖాస్తు చేయవచ్చు.",
+      "retrieved": [
+        "kcc",
+        "pm_kisan",
+        "smam"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "விதை, உரம் வாங்க விவசாயிகளுக்கு கடன் எந்தத் திட்டத்தில் கிடைக்கும்?",
+      "lang": "ta",
+      "gold_scheme": "kcc",
+      "must_contain": "கிசான் கிரெடிட் கார்டு",
+      "answer": "கிசான் கிரெடிட் கார்டு (கேசிசி) மூலம் விவசாயிகளுக்கு விதை, உரம் மற்றும் பிற பயிர்த் தேவைகளுக்கு குறுகிய கால கடன் கிடைக்கும். ₹3 லட்சம் வரை மானிய வட்டி விகிதத்தில் கடன் வழங்கப்படும்; உரிய நேரத்தில் திருப்பிச் செலுத்தினால் கூடுதல் சலுகை உண்டு. விவசாயிகள் எந்த வங்கிக் கிளையிலும் விண்ணப்பிக்கலாம்.",
+      "retrieved": [
+        "kcc",
+        "smam",
+        "ayushman"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "Is there a subsidy to buy a tractor?",
+      "lang": "en",
+      "gold_scheme": "smam",
+      "must_contain": "40",
+      "answer": "The Sub-Mission on Agricultural Mechanization (SMAM) gives subsidy for buying tractors and other farm machinery. Small and marginal farmers, women and SC/ST farmers generally get a higher subsidy of 40 to 50 percent of the cost. Apply through the state agriculture department portal; a bank loan can be combined with the subsidy.",
+      "retrieved": [
+        "smam",
+        "pm_kisan",
+        "kcc"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "ट्रैक्टर खरीदने पर सब्सिडी कितनी मिलती है?",
+      "lang": "hi",
+      "gold_scheme": "smam",
+      "must_contain": "40",
+      "answer": "कृषि यंत्रीकरण उप-मिशन (एसएमएएम) के तहत ट्रैक्टर और अन्य कृषि मशीनरी खरीदने पर सब्सिडी मिलती है। लघु और सीमांत किसानों, महिलाओं तथा एससी/एसटी किसानों को आमतौर पर लागत का 40 से 50 प्रतिशत तक अधिक सब्सिडी दी जाती है। राज्य कृषि विभाग के पोर्टल पर आवेदन करें; बैंक ऋण के साथ सब्सिडी ली जा सकती है।",
+      "retrieved": [
+        "smam",
+        "kcc",
+        "legal_aid"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "ట్రాక్టర్ కొనడానికి సబ్సిడీ ఎంత వస్తుంది?",
+      "lang": "te",
+      "gold_scheme": "smam",
+      "must_contain": "40",
+      "answer": "వ్యవసాయ యాంత్రీకరణ ఉప-మిషన్ (ఎస్‌ఎంఏఎం) కింద ట్రాక్టర్లు, ఇతర వ్యవసాయ యంత్రాల కొనుగోలుకు సబ్సిడీ లభిస్తుంది. చిన్న, సన్నకారు రైతులు, మహిళలు, ఎస్సీ/ఎస్టీ రైతులకు సాధారణంగా ఖర్చులో 40 నుంచి 50 శాతం వరకు సబ్సిడీ ఇస్తారు. రాష్ట్ర వ్యవసాయ శాఖ పోర్టల్‌లో దరఖాస్తు చేయాలి; బ్యాంకు రుణంతో కలిపి సబ్సిడీ పొందవచ్చు.",
+      "retrieved": [
+        "smam",
+        "ayushman",
+        "pm_kisan"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "டிராக்டர் வாங்க மானியம் எவ்வளவு கிடைக்கும்?",
+      "lang": "ta",
+      "gold_scheme": "smam",
+      "must_contain": "40",
+      "answer": "வேளாண் இயந்திரமயமாக்கல் துணை இயக்கம் (எஸ்எம்ஏஎம்) மூலம் டிராக்டர் மற்றும் பிற விவசாய இயந்திரங்கள் வாங்க மானியம் வழங்கப்படுகிறது. சிறு, குறு விவசாயிகள், பெண்கள், எஸ்சி/எஸ்டி விவசாயிகளுக்கு பொதுவாக செலவில் 40 முதல் 50 சதவீதம் வரை மானியம் கிடைக்கும். மாநில வேளாண் துறை இணையதளத்தில் விண்ணப்பிக்கவும்; வங்கிக் கடனுடன் மானியத்தை இணைக்கலாம்.",
+      "retrieved": [
+        "smam",
+        "kcc",
+        "legal_aid"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "What premium do farmers pay for crop insurance in kharif?",
+      "lang": "en",
+      "gold_scheme": "pmfby",
+      "must_contain": "2 percent",
+      "answer": "Pradhan Mantri Fasal Bima Yojana (PMFBY) is crop insurance against loss from drought, flood, pests and unseasonal rain. Farmers pay a low premium: 2 percent for kharif food crops, 1.5 percent for rabi food crops and 5 percent for commercial and horticultural crops. Enrol through your bank, a CSC or pmfby.gov.in before the cut-off date.",
+      "retrieved": [
+        "pmfby",
+        "kcc",
+        "smam"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "फसल बीमा में खरीफ फसल के लिए किसान को कितना प्रीमियम देना होता है?",
+      "lang": "hi",
+      "gold_scheme": "pmfby",
+      "must_contain": "2 प्रतिशत",
+      "answer": "प्रधानमंत्री फसल बीमा योजना (पीएमएफबीवाई) सूखा, बाढ़, कीट और बेमौसम बारिश से फसल नुकसान का बीमा है। किसान को कम प्रीमियम देना होता है: खरीफ खाद्य फसलों के लिए 2 प्रतिशत, रबी खाद्य फसलों के लिए 1.5 प्रतिशत और वाणिज्यिक व बागवानी फसलों के लिए 5 प्रतिशत। शेष प्रीमियम सरकार देती है।",
+      "retrieved": [
+        "pmfby",
+        "kcc",
+        "pm_kisan"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "పంట బీమాలో ఖరీఫ్ పంటలకు రైతు ఎంత ప్రీమియం చెల్లించాలి?",
+      "lang": "te",
+      "gold_scheme": "pmfby",
+      "must_contain": "2 శాతం",
+      "answer": "ప్రధానమంత్రి ఫసల్ బీమా యోజన (పీఎంఎఫ్‌బీవై) కరవు, వరదలు, తెగుళ్లు, అకాల వర్షాల వల్ల కలిగే పంట నష్టానికి బీమా ఇస్తుంది. రైతులు తక్కువ ప్రీమియం చెల్లిస్తారు: ఖరీఫ్ ఆహార పంటలకు 2 శాతం, రబీ ఆహార పంటలకు 1.5 శాతం, వాణిజ్య, ఉద్యాన పంటలకు 5 శాతం. మిగిలిన ప్రీమియం ప్రభుత్వం చెల్లిస్తుంది.",
+      "retrieved": [
+        "pmfby",
+        "kcc",
+        "pm_kisan"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "பயிர்க் காப்பீட்டில் காரீஃப் பயிருக்கு விவசாயி எவ்வளவு பிரீமியம் செலுத்த வேண்டும்?",
+      "lang": "ta",
+      "gold_scheme": "pmfby",
+      "must_contain": "2 சதவீதம்",
+      "answer": "பிரதம மந்திரி பசல் பீமா யோஜனா (பிஎம்எஃப்பிவை) வறட்சி, வெள்ளம், பூச்சித் தாக்குதல், பருவமில்லா மழை போன்றவற்றால் ஏற்படும் பயிர் இழப்புக்கு காப்பீடு வழங்குகிறது. விவசாயிகள் குறைந்த பிரீமியம் செலுத்தினால் போதும்: காரீஃப் உணவுப் பயிர்களுக்கு 2 சதவீதம், ரபி உணவுப் பயிர்களுக்கு 1.5 சதவீதம், வணிக மற்றும் தோட்டக்கலைப் பயிர்களுக்கு 5 சதவீதம். மீதியை அரசு செலுத்தும்.",
+      "retrieved": [
+        "pmfby",
+        "kcc",
+        "smam"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "How much free hospital treatment cover does a poor family get?",
+      "lang": "en",
+      "gold_scheme": "ayushman",
+      "must_contain": "₹5",
+      "answer": "Ayushman Bharat PM-JAY gives health cover of up to ₹5 lakh per family per year for hospital treatment, cashless, at empanelled hospitals. Eligibility is based on SECC data. You can check your Ayushman card status at a CSC or at the Ayushman Mitra desk in the hospital.",
+      "retrieved": [
+        "ayushman",
+        "smam",
+        "legal_aid"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "गरीब परिवार को अस्पताल में मुफ्त इलाज का कितना कवर मिलता है?",
+      "lang": "hi",
+      "gold_scheme": "ayushman",
+      "must_contain": "₹5",
+      "answer": "आयुष्मान भारत पीएम-जेएवाई के तहत सूचीबद्ध अस्पतालों में इलाज के लिए प्रति परिवार प्रति वर्ष ₹5 लाख तक का नकद-रहित स्वास्थ्य कवर मिलता है। पात्रता एसईसीसी डेटा पर आधारित है। आयुष्मान कार्ड की स्थिति सीएससी या अस्पताल के आयुष्मान मित्र डेस्क पर जांची जा सकती है।",
+      "retrieved": [
+        "ayushman",
+        "kcc",
+        "legal_aid"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "పేద కుటుంబానికి ఆసుపత్రిలో ఉచిత చికిత్సకు ఎంత బీమా లభిస్తుంది?",
+      "lang": "te",
+      "gold_scheme": "ayushman",
+      "must_contain": "₹5",
+      "answer": "ఆయుష్మాన్ భారత్ పీఎం-జేఏవై కింద నమోదైన ఆసుపత్రులలో చికిత్సకు కుటుంబానికి సంవత్సరానికి ₹5 లక్షల వరకు నగదు రహిత ఆరోగ్య బీమా లభిస్తుంది. అర్హత ఎస్‌ఈసీసీ డేటా ఆధారంగా ఉంటుంది. ఆయుష్మాన్ కార్డ్ స్థితిని సీఎస్‌సీ లేదా ఆసుపత్రిలోని ఆయుష్మాన్ మిత్ర డెస్క్ వద్ద తెలుసుకోవచ్చు.",
+      "retrieved": [
+        "ayushman",
+        "pmfby",
+        "legal_aid"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "ஏழைக் குடும்பத்துக்கு மருத்துவமனையில் இலவச சிகிச்சைக்கு எவ்வளவு காப்பீடு கிடைக்கும்?",
+      "lang": "ta",
+      "gold_scheme": "ayushman",
+      "must_contain": "₹5",
+      "answer": "ஆயுஷ்மான் பாரத் பிஎம்-ஜேஏஒய் திட்டத்தில் பதிவு பெற்ற மருத்துவமனைகளில் சிகிச்சைக்கு ஒரு குடும்பத்துக்கு ஆண்டுக்கு ₹5 லட்சம் வரை பணமில்லா சுகாதாரக் காப்பீடு கிடைக்கும். தகுதி எஸ்இசிசி தரவின் அடிப்படையில் தீர்மானிக்கப்படும். ஆயுஷ்மான் அட்டை நிலையை சிஎஸ்சி அல்லது மருத்துவமனையின் ஆயுஷ்மான் மித்ரா மேசையில் அறியலாம்.",
+      "retrieved": [
+        "ayushman",
+        "legal_aid",
+        "kcc"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "How can a woman get a free lawyer?",
+      "lang": "en",
+      "gold_scheme": "legal_aid",
+      "must_contain": "15100",
+      "answer": "The Sub-Mission on Agricultural Mechanization (SMAM) gives subsidy for buying tractors and other farm machinery. Small and marginal farmers, women and SC/ST farmers generally get a higher subsidy of 40 to 50 percent of the cost. Apply through the state agriculture department portal; a bank loan can be combined with the subsidy.",
+      "retrieved": [
+        "smam",
+        "ayushman",
+        "kcc"
+      ],
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "mrr": 0.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 0.0
+    },
+    {
+      "question": "महिला को मुफ्त वकील कैसे मिल सकता है?",
+      "lang": "hi",
+      "gold_scheme": "legal_aid",
+      "must_contain": "15100",
+      "answer": "विधिक सेवा प्राधिकरण अधिनियम के तहत महिलाओं, बच्चों, एससी/एसटी व्यक्तियों, हिरासत में लिए गए लोगों, दिव्यांगों और राज्य द्वारा तय सीमा से कम वार्षिक आय वालों को मुफ्त कानूनी सहायता मिलती है। जिला विधिक सेवा प्राधिकरण से संपर्क करें या हेल्पलाइन 15100 पर कॉल करें।",
+      "retrieved": [
+        "legal_aid",
+        "kcc",
+        "smam"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "మహిళకు ఉచిత న్యాయవాది ఎలా లభిస్తారు?",
+      "lang": "te",
+      "gold_scheme": "legal_aid",
+      "must_contain": "15100",
+      "answer": "న్యాయ సేవల అధికార చట్టం కింద మహిళలు, పిల్లలు, ఎస్సీ/ఎస్టీలు, కస్టడీలో ఉన్నవారు, దివ్యాంగులు, రాష్ట్రం నిర్ణయించిన పరిమితి కంటే తక్కువ వార్షిక ఆదాయం ఉన్నవారికి ఉచిత న్యాయ సహాయం లభిస్తుంది. జిల్లా న్యాయ సేవా అధికార సంస్థను సంప్రదించండి లేదా హెల్ప్‌లైన్ 15100కు కాల్ చేయండి.",
+      "retrieved": [
+        "legal_aid",
+        "smam",
+        "kcc"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    },
+    {
+      "question": "பெண்ணுக்கு இலவச வழக்கறிஞர் எப்படி கிடைப்பார்?",
+      "lang": "ta",
+      "gold_scheme": "legal_aid",
+      "must_contain": "15100",
+      "answer": "சட்டப் பணிகள் ஆணையச் சட்டத்தின் கீழ் பெண்கள், குழந்தைகள், எஸ்சி/எஸ்டி மக்கள், காவலில் உள்ளவர்கள், மாற்றுத்திறனாளிகள் மற்றும் மாநிலம் நிர்ணயித்த வரம்புக்குக் குறைவான ஆண்டு வருமானம் உள்ளவர்களுக்கு இலவச சட்ட உதவி கிடைக்கும். மாவட்ட சட்டப் பணிகள் ஆணைக்குழுவை அணுகவும் அல்லது 15100 உதவி எண்ணை அழைக்கவும்.",
+      "retrieved": [
+        "legal_aid",
+        "kcc",
+        "smam"
+      ],
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "mrr": 1.0,
+      "faithfulness": 1.0,
+      "answer_has_key_fact": 1.0
+    }
+  ]
+}
